@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Switch and Break, Digital timer Process</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <!--Timer section-->
+    <div class="clock-container">
+      <div class="tap-buttons">
+        <button class="tap tap-1 active">Timer</button>
+        <button class="tap tap-2">Stopwatch</button>
+        <button class="tap tap-3">Countdown</button>
+      </div>
+
+      <!--Timer-screen-->
+      <div class="timer-screen active">
+        <div class="round" id="round">
+          <div class="display-timer" id="timer-display">
+            <span class="hour">02</span>
+            <span>:</span>
+            <span class="minutes">50</span>
+            <span>:</span>
+            <span class="seconds">00</span>
+          </div>
+        </div>
+        <div class="date-diplay">
+          <span class="year">2025</span>
+          <span>:</span>
+          <span class="month">Oct</span>
+          <span>:</span>
+          <span class="date">31</span>
+          <span>:</span>
+          <span class="day">Tue</span>
+        </div>
+      </div>
+      <!--Stopwatch section-->
+      <div class="stopwatch-screen">
+        <div class="round" id="round">
+          <div class="display-stopwatch" id="stopwatch-display">
+            <span class="stophour">00</span>
+            <span>:</span>
+            <span class="stopminutes">00</span>
+            <span>:</span>
+            <span class="stopseconds">00</span>
+            <span>:</span>
+            <span class="stopmilseconds">00</span>
+          </div>
+        </div>
+        <div class="control-times">
+          <button class="add-Btn" id="add30Secs">+0:30</button>
+          <button class="add-Btn" id="add60Secs">+1:00</button>
+        </div>
+        <div class="main-buttons">
+          <button class="play" id="playPause">▶️</button>
+          <button class="reset" id="reset">↻</button>
+        </div>
+      </div>
+      <!--Countdown-->
+      <div class="countdown-screen">
+        <div class="round" id="round-1">
+          <div class="display-countdown" id="countdown-display">00:00:00</div>
+        </div>
+        <div class="control-times">
+          <button class="add-Btn" id="add30Secsi">+0:30</button>
+          <button class="add-Btn" id="add60Secsi">+1:00</button>
+          <button class="add-Btn" id="add3600Secsi">+1:00:00</button>
+        </div>
+        <div class="main-buttons">
+          <button class="countdownplay" id="countdownplayPause">▶️</button>
+          <button class="countdownreset" id="countdownreset">↻</button>
+        </div>
+        <form class="inputs-inputs" id="inputs-inputs">
+          <label for="hour">H</label>
+          <input type="number" id="hour" placeholder="enter hour" />
+
+          <label for="minutes">M</label>
+          <input
+            type="number"
+            id="minutes"
+            placeholder="enter minutes e.g 0-59"
+            min="0"
+            max="59"
+          />
+          <label for="seconds">S</label>
+          <input
+            type="number"
+            id="seconds"
+            placeholder="enter seconds e.g 0-59"
+            min="0"
+            max="59"
+          />
+          <button type="submit" class="add-btn" id="start">Start</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
